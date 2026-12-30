@@ -16,7 +16,7 @@ select distinct payment_method from sales_data;
 
 -- 3. Data Exploration
 -- find the data of the first and last order 
--- hoe many years of sales are available
+-- how many years of sales are available
 
 select
 min(order_date) as first_order,
