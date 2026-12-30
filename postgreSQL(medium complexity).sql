@@ -58,7 +58,7 @@ order by sd.total_amount desc ;
 
 -- 5.DISTINCT ON-> clause allows you to retrive unique rows based on specified columns.
 --            include order by is not necessary but if you do include ORDER BY, its leftmost expressions must match DISTINCT ON or PostgreSQL will throw an error.
--- the difference between distinct on and distinct is that if distinct find duplicate column then it removes both the column but distinct on include one of them       
+-- the difference between distinct on and distinct is that distinct compare all the selected column but distinct on compare the column which are inside the brackets.       
 select
 distinct on (sd.customer_name) sd.customer_name,sd.customer_country ,sd.customer_email
 from sales_data sd
